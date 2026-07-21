@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { useEffect, useState } from "react";
 
 const roles = ["compute platforms", "distributed systems", "reliable infrastructure", "performance at scale"];
@@ -88,7 +87,7 @@ export default function Home() {
       </nav>
 
       <section id="top" className="hero shell">
-        <Image className="hero-image" src="/planetary-infrastructure.png" alt="Abstract global compute, storage and networking infrastructure" fill priority sizes="100vw" />
+        <img className="hero-image" src="planetary-infrastructure.png" alt="Abstract global compute, storage and networking infrastructure" />
         <div className="hero-shade" />
         <div className="hero-copy">
           <p className="eyebrow"><span className="pulse" /> SOFTWARE ENGINEER · INFRASTRUCTURE</p>
